@@ -2,12 +2,12 @@
 local M = {}
 
 ---The Socle server release this plugin is tested against.
-M.PINNED = "0.30.0"
+M.PINNED = "0.31.0"
 
 ---The sha256 of the PINNED release's socle-lsp jar. The pinned jar must
 ---match it; the release's SHA256SUMS is only used for a `version` the user
 ---set. Bump it together with PINNED.
-M.PINNED_SHA256 = "e0d085e18f1544b6dde188ef3f98afb821bb133823699e55f98d7c63cf16a109"
+M.PINNED_SHA256 = "dafccc967be15395273755f1b9d462d9e72c30c6dd90be138506be5287d5f5a1"
 
 ---The lowest server version that understands each `settings` option.
 ---@type table<string, string>
